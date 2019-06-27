@@ -9,6 +9,7 @@
 | ```email```           | string    | not null, indexed, unique |
 | ```password_digest``` | string    | not null                  |
 | ```session_token```   | string    | not null, indexed, unique |
+| ```followers```  | integer  | not null, array: true, default: []              |
 | ```created_at```      | datetime  | not null                  |
 | ```updated_at```      | datetime  | not null                  |
 
@@ -21,6 +22,7 @@
 | ```id```          | integer   | not null, primary key |
 | ```name```        | string    | not null, indexed     |
 | ```about```       | text      |                       |
+| ```followers```  | integer  | not null, array: true, default: []              |
 | ```created_at```  | datetime  | not null              |
 | ```updated_at```  | datetime  | not null              |
 
@@ -32,7 +34,7 @@
 |--------------|-----------|--------------------------------------------------|
 | id           | integer   | not null, primary key                            |
 | title        | string    | not null                                         |
-| type         | string    | not null, inclusion: { in: [album, ep, single] } |
+| type         | string    | not null |
 | artist_id    | integer   | not null, foreign key                            |
 | release_date | datetime  | not null                                         |
 
@@ -47,6 +49,27 @@
 | ```artist_id```   | integer   | not null, foreign key |
 | ```album_id```    | integer   | not null, foreign key |
 | ```playlist_id``` | integer   | foreign key           |
+
+
+## **```playlists```**
+
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| ```id```          | integer   | not null, primary key |
+| ```title```       | string    | not null              |
+| ```description``` | text      |                       |
+| ```user_id```     | integer   | not null, foreign key |
+
+
+## **```playlist items```**
+
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| ```playlist_id``` | integer   | not null, foreign key |
+| ```track_id```    | integer   | not null, foreign key |
+| ```position```    | integer   | not null              |
 
 
 ## **```shows```**
