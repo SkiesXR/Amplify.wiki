@@ -62,7 +62,7 @@
 | ```playlist_followers```     | integer   | not null, foreign key, array: true, default: [] |
 
 
-## **```playlist items```**
+## **```playlist_items```**
 
 
 | column name | data type | details               |
@@ -83,7 +83,7 @@
 | ```about```       | text      | not null              |
 
 
-## **```show episodes```**
+## **```show_episodes```**
 
 | column name  | data type | details               |
 |--------------|-----------|-----------------------|
