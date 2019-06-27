@@ -48,7 +48,6 @@
 | ```length```      | integer   | not null              |
 | ```artist_id```   | integer   | not null, foreign key |
 | ```album_id```    | integer   | not null, foreign key |
-| ```playlist_id``` | integer   | foreign key           |
 
 
 ## **```playlists```**
