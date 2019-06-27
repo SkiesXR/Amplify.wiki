@@ -47,3 +47,26 @@
 | ```artist_id```   | integer   | not null, foreign key |
 | ```album_id```    | integer   | not null, foreign key |
 | ```playlist_id``` | integer   | foreign key           |
+
+
+## **```shows```**
+
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| ```id```          | integer   | not null, primary key |
+| ```title```       | string    | not null, indexed     |
+| ```author_id```   | integer   | not null, foreign key |
+| ```about```       | text      | not null              |
+
+
+## **```show episodes```**
+
+| column name  | data type | details               |
+|--------------|-----------|-----------------------|
+| ```id```           | integer   | not null, primary key |
+| ```title```        | string    | not null, indexed     |
+| ```release_date``` | datetime  | not null              |
+| ```show_id```      | integer   | not null, foreign key |
+| ```author_id```    | integer   | not null, foreign key |
+| ```length```       | integer   | not null              |
