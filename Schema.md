@@ -9,7 +9,7 @@
 | ```email```           | string    | not null, indexed, unique |
 | ```password_digest``` | string    | not null                  |
 | ```session_token```   | string    | not null, indexed, unique |
-| ```followers```  | integer  | not null, array: true, default: []              |
+| ```followers```  | integer  | not null, foreign key, array: true, default: []              |
 | ```created_at```      | datetime  | not null                  |
 | ```updated_at```      | datetime  | not null                  |
 
@@ -60,6 +60,7 @@
 | ```title```       | string    | not null              |
 | ```description``` | text      |                       |
 | ```user_id```     | integer   | not null, foreign key |
+| ```playlist_followers```     | integer   | not null, foreign key, array: true, default: [] |
 
 
 ## **```playlist items```**
