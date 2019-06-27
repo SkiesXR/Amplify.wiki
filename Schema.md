@@ -89,6 +89,7 @@
 |--------------|-----------|-----------------------|
 | ```id```           | integer   | not null, primary key |
 | ```title```        | string    | not null, indexed     |
+| ```description```  | text    | not null, indexed     |
 | ```release_date``` | datetime  | not null              |
 | ```show_id```      | integer   | not null, foreign key |
 | ```author_id```    | integer   | not null, foreign key |
