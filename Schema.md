@@ -80,7 +80,7 @@
 |-------------|-----------|-----------------------|
 | ```id```          | integer   | not null, primary key |
 | ```title```       | string    | not null, indexed     |
-| ```length```      | integer   | not null              |
+| ```length```      | string  | not null              |
 | ```artist_id```   | integer   | not null, foreign key |
 | ```album_id```    | integer   | not null, foreign key |
 
@@ -143,7 +143,7 @@
 | ```description```  | text    | not null, indexed     |
 | ```release_date``` | datetime  | not null              |
 | ```show_id```      | integer   | not null, foreign key |
-| ```length```       | integer   | not null              |
+| ```length```       | string   | not null              |
 
 * ```show_id``` references ```show``` table
 * ```[title, show_id] unique: true```
