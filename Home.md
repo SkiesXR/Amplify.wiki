@@ -1,4 +1,6 @@
-Welcome to the Amplify wiki!
+Welcome to the **Amplify wiki**!
+<br>
+Amplify is a Spotify clone.
 
 # Amplify Design Documents
 * [MVP list](https://github.com/SkiesXR/Amplify/wiki/MVPs)
