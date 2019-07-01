@@ -148,6 +148,15 @@
                 length: 45:34
             }
         }
+    },
+
+    session: {
+        currentUser: username
+    },
+
+    errors: {
+        sessionErrors: ["Invalid Username or Password", "Password must be at least 8 characters", "Username has already been taken", "Email is already registered"]
+        playlistsErrors: ["Playlist name cannot be blank"]
     }
 }
 ```
