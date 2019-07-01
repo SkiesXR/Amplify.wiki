@@ -9,3 +9,4 @@ Amplify is a [Spotify](http://www.spotify.com) clone.
 * [Schema](https://github.com/SkiesXR/Amplify/wiki/Schema)
 * [Sample State](https://github.com/SkiesXR/Amplify/wiki/Sample-State)
 * [Frontend Routes](https://github.com/SkiesXR/Amplify/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/SkiesXR/Amplify/wiki/Backend-Routes)
