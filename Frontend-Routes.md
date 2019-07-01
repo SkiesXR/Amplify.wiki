@@ -33,14 +33,34 @@
 |-----------------|-----------|
 | ```users/:userId``` | ```Profile```   |
 
+##  Main Content :: Browse
+
+| Route    | Components |
+|-----------------|-----------|
+| ```browse/featured``` | ```FeaturedIndex```, ```FeaturedIndexItem```   |
+| ```browse/podcasts``` | ```PodcastsIndex```, ```PodcastsIndexItem```   |
+| ```browse/charts``` | ```ChartsIndex```, ```ChartsIndexItem```   |
+| ```browse/newreleases``` | ```NewReleasesIndex```, ```NewReleasesIndexItem```   |
+| ```browse/discover``` | ```DiscoverIndex```, ```DiscoverIndexItem```   |
+
 ##  Main Content :: Collection
 
 | Route    | Components |
 |-----------------|-----------|
 | ```collection/playlists``` | ```PlaylistIndex```, ```PlaylistIndexItem```   |
-| ```collection/made-for-you``` | ```Discover```, ```DailyMixes```   |
+| ```collection/made-for-you``` | ```DiscoverIndex```, ```DailyMixes```   |
 | ```collection/tracks``` | ```TracksIndex```, ```TracksIndexItem```   |
 | ```collection/podcasts``` | ```PodcastsIndex```, ```PodcastsIndexItem```   |
+
+##  Main Content :: Show
+
+| Route    | Components |
+|-----------------|-----------|
+| ```collection/featured``` | ```FeaturedIndex```, ```FeaturedIndexItem```   |
+| ```collection/podcasts``` | ```PodcastsIndex```, ```PodcastsIndexItem```   |
+| ```collection/charts``` | ```ChartsIndex```, ```ChartsIndexItem```   |
+| ```collection/newreleases``` | ```NewReleasesIndex```, ```NewReleasesIndexItem```   |
+| ```collection/discover``` | ```DiscoverIndex```, ```DiscoverIndexItem```   |
 
 
 
