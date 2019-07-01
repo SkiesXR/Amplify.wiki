@@ -90,9 +90,7 @@
 * ```track``` belongs to an ```artist```
 * ```track``` has many ```likes```
 
-
-
-## **```playlists```**
+## **```playlist```**
 
 
 | column name | data type | details               |
@@ -101,11 +99,14 @@
 | ```title```       | string    | not null              |
 | ```description``` | text      |                       |
 | ```user_id```     | integer   | not null, foreign key |
-| ```playlist_followers```     | integer   | not null, foreign key, array: true, default: [] |
+
+* ```[ title, user_id] unique: true```
+* ```user_id``` references the ```user``` table
+* ```playlist``` belongs to a ```user```
+* ```playlist``` has many ```tracks```
 
 
 ## **```playlist_items```**
-
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
@@ -113,16 +114,24 @@
 | ```track_id```    | integer   | not null, foreign key |
 | ```position```    | integer   | not null              |
 
+* ```playlist_id``` references ```playlist``` table
+* ```track_id``` references ```tracks``` table
+* ```[playlist_id, track_id] unique: true
+* ```playlist item``` belongs to a ```playlist```
+* ```playlist item``` belongs to a ```track```
 
-## **```shows```**
+## **```show```**
 
 
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | ```id```          | integer   | not null, primary key |
 | ```title```       | string    | not null, indexed     |
-| ```author_id```   | integer   | not null, foreign key |
-| ```about```       | text      | not null              |
+| ```author```      | integer   | not null |
+| ```description``` | text      | not null        |
+| ```image_url```   | string    | not null              |
+
+* ```show``` has many ```show_episodes```
 
 
 ## **```show_episodes```**
@@ -134,5 +143,8 @@
 | ```description```  | text    | not null, indexed     |
 | ```release_date``` | datetime  | not null              |
 | ```show_id```      | integer   | not null, foreign key |
-| ```author_id```    | integer   | not null, foreign key |
 | ```length```       | integer   | not null              |
+
+* ```show_id``` references ```show``` table
+* ```[title, show_id] unique: true```
+* ```show_episode``` belongs to a ```show```
