@@ -116,7 +116,7 @@
 
 * ```playlist_id``` references ```playlist``` table
 * ```track_id``` references ```tracks``` table
-* ```[playlist_id, track_id] unique: true
+* ```[playlist_id, track_id] unique: true```
 * ```playlist item``` belongs to a ```playlist```
 * ```playlist item``` belongs to a ```track```
 
