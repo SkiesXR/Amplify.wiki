@@ -1,6 +1,6 @@
 # Database Schema
 
-## **```users```**
+## **```user```**
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -9,12 +9,41 @@
 | ```email```           | string    | not null, indexed, unique |
 | ```password_digest``` | string    | not null                  |
 | ```session_token```   | string    | not null, indexed, unique |
-| ```followers```  | integer  | not null, foreign key, array: true, default: []              |
-| ```created_at```      | datetime  | not null                  |
-| ```updated_at```      | datetime  | not null                  |
+| ```image_url```   | string    |                       |
 
+* ```user``` has many ```playlists```
+* ```user``` has many followers (```follows```)
+* ```user``` has many people he/she follows (```follows```)
+* ```user``` has many songs he/she liked (```likes```)
 
-## **```artists```**
+## **```follows```**
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| ```id```              | integer   | not null, primary key     |
+| ```follower_id```     | integer   | not null, foreign key     |
+| ```followee_id```     | integer   | not null, foreign key     |
+
+* ```follower_id``` references ```users``` table
+* ```followee_id``` references ```users``` table
+* ```[ follower_id, followee_id] unique: true```
+* ```user``` has many followers
+* ```user``` is a followee of other user(s)
+
+## **```likes```**
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| ```id```              | integer   | not null, primary key     |
+| ```user_id```     | integer   | not null, foreign key     |
+| ```track_id```     | integer   | not null, foreign key     |
+
+* ```track_id``` references the ```tracks``` table
+* ```user_id``` references the ```user``` table
+* ```[track_id, user_id]``` ```unique: true```
+* ```like``` belongs to a user and a track
+
+## **```artist```**
 
 
 | column name | data type | details               |
@@ -22,21 +51,27 @@
 | ```id```          | integer   | not null, primary key |
 | ```name```        | string    | not null, indexed     |
 | ```about```       | text      |                       |
-| ```followers```  | integer  | not null, array: true, default: []              |
-| ```created_at```  | datetime  | not null              |
-| ```updated_at```  | datetime  | not null              |
+| ```image_url```   | string    |                       |
+
+* ```artist``` has many ```tracks```
+* ```artist``` has many ```albums```
 
 
-## **```albums```**
+## **```album```**
 
 
 | column name  | data type | details                                          |
 |--------------|-----------|--------------------------------------------------|
-| id           | integer   | not null, primary key                            |
-| title        | string    | not null                                         |
-| type         | string    | not null |
-| artist_id    | integer   | not null, foreign key                            |
-| release_date | datetime  | not null                                         |
+| ```id```           | integer   | not null, primary key                            |
+| ```title```        | string    | not null                                         |
+| ```type```         | string    | not null |
+| ```artist_id```    | integer   | not null, foreign key                            |
+| ```release_date``` | datetime  | not null                                         |
+| ```image_url```   | string    | not null                      |
+
+* ```artist_id``` references ```artist``` table
+* ```album``` belongs to an ```artist```
+* ```album``` has many ```tracks```
 
 ## **```tracks```**
 
@@ -48,6 +83,13 @@
 | ```length```      | integer   | not null              |
 | ```artist_id```   | integer   | not null, foreign key |
 | ```album_id```    | integer   | not null, foreign key |
+
+* ```artist_id``` references ```artists``` table
+* ```album_id``` references ```albums``` table
+* ```track``` belongs to an ```album```
+* ```track``` belongs to an ```artist```
+* ```track``` has many ```likes```
+
 
 
 ## **```playlists```**
