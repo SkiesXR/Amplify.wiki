@@ -21,14 +21,14 @@
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
 | ```id```              | integer   | not null, primary key     |
+| ```leader_id```     | integer   | not null, foreign key     |
 | ```follower_id```     | integer   | not null, foreign key     |
-| ```followee_id```     | integer   | not null, foreign key     |
 
 * ```follower_id``` references ```users``` table
-* ```followee_id``` references ```users``` table
-* ```[ follower_id, followee_id] unique: true```
+* ```leader_id``` references ```users``` table
+* ```[ follower_id, leader_id] unique: true```
+* ```user``` has many leaders
 * ```user``` has many followers
-* ```user``` is a followee of other user(s)
 
 ## **```likes```**
 
