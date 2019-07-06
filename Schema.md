@@ -149,7 +149,7 @@
 |--------------|-----------|-----------------------|
 | ```id```           | integer   | not null, primary key |
 | ```title```        | string    | not null, indexed     |
-| ```description```  | text    | not null, indexed     |
+| ```description```  | text    | not null     |
 | ```release_date``` | datetime  | not null              |
 | ```show_id```      | integer   | not null, foreign key |
 | ```length```       | string   | not null              |
