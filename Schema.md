@@ -59,7 +59,7 @@
 |-------------|-----------|-----------------------|
 | ```id```          | integer   | not null, primary key |
 | ```name```        | string    | not null, indexed     |
-| ```about```       | text      |                       |
+| ```bio```       | text      |                       |
 | ```image_url```   | string    |                       |
 
 * ```artist``` has many ```tracks```
