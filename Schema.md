@@ -43,6 +43,15 @@
 * ```[track_id, user_id]``` ```unique: true```
 * ```like``` belongs to a user and a track
 
+## **```genres```**
+
+| column name     | data type | details                   |
+|-----------------|-----------|---------------------------|
+| ```id```              | integer   | not null, primary key     |
+| ```category```        | string    | not null, indexed, unique |
+
+* ```genre``` has many ```artists```
+
 ## **```artist```**
 
 
