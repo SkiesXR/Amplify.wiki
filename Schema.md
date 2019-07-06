@@ -72,7 +72,7 @@
 | column name  | data type | details                                          |
 |--------------|-----------|--------------------------------------------------|
 | ```id```           | integer   | not null, primary key                            |
-| ```title```        | string    | not null, index                                      |
+| ```title```        | string    | not null, indexed                                      |
 | ```type```         | string    | not null |
 | ```artist_id```    | integer   | not null, foreign key                            |
 | ```release_date``` | datetime  | not null                                         |
