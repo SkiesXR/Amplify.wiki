@@ -37,13 +37,13 @@
             1: {
                 id: 1,
                 name: 'Radiohead',
-                about: "At some point in the early 21st century, Radiohead became something more than a band...",
+                bio: "At some point in the early 21st century, Radiohead became something more than a band...",
                 image_url: 'http://www.google.com/images/artist1_img.jpg'
             },
             2: {
                 id: 2,
                 name: 'Depeche Mode',
-                about: "Originally a product of Britain's new romantic movement, Depeche Mode went on to become the quintessential electro pop band of the 1980s. ...",
+                bio: "Originally a product of Britain's new romantic movement, Depeche Mode went on to become the quintessential electro pop band of the 1980s. ...",
                 image_url: 'http://www.google.com/images/artist1_img.jpg'
             }
         },
