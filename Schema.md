@@ -105,7 +105,7 @@
 | column name | data type | details               |
 |-------------|-----------|-----------------------|
 | ```id```          | integer   | not null, primary key |
-| ```title```       | string    | not null              |
+| ```title```       | string    | not null, indexed              |
 | ```description``` | text      |                       |
 | ```user_id```     | integer   | not null, foreign key |
 
