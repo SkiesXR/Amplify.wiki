@@ -43,6 +43,7 @@
 | ```/browse/charts``` | ```ChartsIndex```, ```ChartsIndexItem```   |
 | ```/browse/newreleases``` | ```NewReleasesIndex```, ```NewReleasesIndexItem```   |
 | ```/browse/discover``` | ```DiscoverIndex```, ```DiscoverIndexItem```   |
+| ```/browse/genres``` | ```GenreIndex```, ```GenreIndexItem```   |
 
 ##  Main Content :: Collection
 
